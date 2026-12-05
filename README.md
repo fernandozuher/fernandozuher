@@ -25,11 +25,9 @@ and adds an operation only where that language's standard library lacks it, gets
 silently wrong, or makes it harder to read than it should be. In closed beta; reviewers
 welcome.
 
-## Upstream contributions
+## Standard library contributions
 
-- **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: standard library
-- **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)**: standard library documentation
-- **[libc++](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**: C++26 library features
+**[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)** · **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)** · **[C++ (libc++)](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**
 
 ---
 [knowyourlanguage.com](https://knowyourlanguage.com) · [LinkedIn](https://www.linkedin.com/in/fernando-c-7b654718b/)

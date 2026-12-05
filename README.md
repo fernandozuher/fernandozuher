@@ -1,5 +1,3 @@
-# Fernando Zuher
-
 Software engineer. I work with a wide range of technologies and care about using each
 one well: knowing what its latest release changed, and what it now does better than
 before.

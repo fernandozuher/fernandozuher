@@ -1,59 +1,34 @@
-<!--
-**fernandozuher/fernandozuher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Fernando Zuher
 
-Here are some ideas to get you started:
+Software engineer. I work with a wide range of technologies and care about using each
+one well: knowing what its latest release changed, and what it now does better than
+before.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
 
-<p align="center"><img src="https://github.com/fernandozuher/fernandozuher/blob/master/images/hello_programming.gif"></p>
+**[Know Your Language](https://knowyourlanguage.com)**: a reference that compares how
+Go, Rust, C, C++, Java, C#, JavaScript, TypeScript, Python and Ruby carry out the same
+operation, side by side. Over 400 pages, each call tied to the release that added it
+and to the language's own documentation, each example a program that ran. Available
+in nine human languages, with an MCP server and an HTTP API so that AI agents can
+check the code they write against the current release rather than their training data.
 
-I am a software analyst at Netcracker Technologies working mainly with Go/Java langs, Angular and PostgreSQL/Oracle databases.
+**[morfo](https://knowyourlanguage.com/morfo)**: a standard-library companion in ten
+languages, organised into the same modules. Each port follows its own language's idiom
+and adds an operation only where that language's standard library lacks it, gets it
+silently wrong, or makes it harder to read than it should be. In closed beta; reviewers
+welcome.
 
-### Computer🖥 and Human🗣 Languages
-I am an enthusiast of computer/human languages!
+## Upstream contributions
 
-In my spare time, I learn/solve programming problems through 9 different programming languages:
-  - C, Go and Rust;
-  - C++, Java and C#;
-  - Javascript/Typescript, Python and Ruby.
+- **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: standard library
+- **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)**: standard library documentation
+- **[libc++](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**: C++26 library features
 
-...in HackerRank and similar programming problems' sites.
+## Other projects
 
-It is not easy to remember their functioning if I don't practice regularly, so I do that. ;-)
-
-[<img align="left" width="100px" src="https://github.com/fernandozuher/fernandozuher/blob/master/images/programming.gif">](https://github.com/fernandozuher/Codility)
-You can check my solutions to their problems in the [Programming problems repo](https://github.com/fernandozuher/programming-problems).
-
-All of those languages have been in my mind to be compared in a beautiful way.
-I am writing a website about that.
-
-As for the human languages, I speak fluently: Portuguese and English. More or less (less) Spanish. I understand Italian much more than I speak.
+[naoqi_webots](https://github.com/fernandozuher/naoqi_webots): a plugin that runs the
+NAO robot's SDK in the Webots simulator.
 
 ---
-
-## &#x1f4c8; GitHub Stats
-
-<a href="https://github.com/fernandozuher/fernandozuher">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandozuher&hide=cmake&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>
-<a href="https://github.com/fernandozuher/fernandozuher">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=fernandozuher&show_icons=true&line_height=33&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Fernando's GitHub Stats" />
-</a>
-
-<a href="https://github.com/fernandozuher/naoqi_webots">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=fernandozuher&repo=naoqi%5Fwebots&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>
-<a href="https://github.com/fernandozuher/programming-problems">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=fernandozuher&repo=programming-problems&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>   
-
----
-Thanks for reading my page! 📫 If I can help you with something related to my work, please, 💬 with me in fernando.zuher@gmail.com o/
+English · Portuguese · Spanish · [knowyourlanguage.com](https://knowyourlanguage.com) · [LinkedIn](https://www.linkedin.com/in/fernando-c-7b654718b/)

@@ -1,6 +1,6 @@
-I work on front-end, back-end and standard libraries, and care about using each
-technology well: knowing what its latest release changed, and what it now does better
-than before.
+I work on front-end, back-end and the standard libraries of programming languages, and
+care about using each technology well: knowing what its latest release changed, and
+what it now does better than before.
 
 ## What I'm building
 

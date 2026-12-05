@@ -17,8 +17,7 @@ TypeScript, Python and Ruby.
 - 👀 **For you**: over 400 pages comparing how the ten languages carry out the same
   operation or concept, each call tied to the release that added it and to the
   language's own documentation, each example a program that ran. Also overviews of
-  ideas such as memory management and typing, and each language's releases to follow,
-  in nine human languages.
+  ideas such as memory management and typing, and each language's releases to follow.
 
 **[morfo](https://knowyourlanguage.com/morfo)**: a standard-library companion in ten
 languages, organised into the same modules. Each port follows its own language's idiom

@@ -19,6 +19,8 @@ TypeScript, Python and Ruby.
   language's own documentation, each example a program that ran. Also overviews of
   ideas such as memory management and typing, and each language's releases to follow.
 
+<p align="center"><a href="https://knowyourlanguage.com"><img src="images/know-your-language.jpg" width="600" alt="Know Your Language: a reliable, up-to-date reference that compares ten programming languages side by side, for your agent and you"></a></p>
+
 **[morfo](https://knowyourlanguage.com/morfo)**: a standard-library companion in ten
 languages, organised into the same modules. Each port follows its own language's idiom
 and adds an operation only where that language's standard library lacks it, gets it
@@ -27,4 +29,6 @@ welcome.
 
 ## Standard library contributions
 
-**[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)** · **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)** · **[C++ (libc++)](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**
+- **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: panic messages in `std`
+- **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)**: package documentation
+- **[C++ (libc++)](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**: C++26 features

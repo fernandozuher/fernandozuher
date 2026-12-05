@@ -25,10 +25,5 @@ welcome.
 - **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)**: standard library documentation
 - **[libc++](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**: C++26 library features
 
-## Other projects
-
-[naoqi_webots](https://github.com/fernandozuher/naoqi_webots): a plugin that runs the
-NAO robot's SDK in the Webots simulator.
-
 ---
-English · Portuguese · Spanish · [knowyourlanguage.com](https://knowyourlanguage.com) · [LinkedIn](https://www.linkedin.com/in/fernando-c-7b654718b/)
+[knowyourlanguage.com](https://knowyourlanguage.com) · [LinkedIn](https://www.linkedin.com/in/fernando-c-7b654718b/)

@@ -7,16 +7,17 @@ what it now does better than before.
 **[Know Your Language](https://knowyourlanguage.com)**: AI agents often write a call
 the way they learned it in training, which may be an older way, one deprecated since,
 or one that doesn't exist. It helps your agent, and you, write and review code that's
-right for the language release your project uses, or for the latest one. It covers ten languages: Go, Rust, C, C++, Java, C#, JavaScript,
-TypeScript, Python and Ruby.
+right for the language release your project uses, or for the latest one. The site
+covers ten languages: Go, Rust, C, C++, Java, C#, JavaScript, TypeScript, Python and
+Ruby.
 
 - 🤖 **For agents**: an MCP server, an HTTP API and an `llms.txt`. Before your agent
   writes or reviews a call, it checks how your language release writes it instead
   of recalling it from training. Free, read-only, with no key or account.
-- 👀 **For you**: over 400 pages comparing how the ten languages carry out the same
+- 👀 **For you**: over 600 pages comparing how the ten languages carry out the same
   operation or concept, each call tied to the release that added it and to the
-  language's own documentation, each example a program that ran. Also overviews of
-  ideas such as memory management and typing, and each language's releases to follow.
+  language's own documentation, each example a program that ran. It also has overviews
+  of ideas such as memory management and typing, and follows each language's releases.
 
 <p align="center"><a href="https://knowyourlanguage.com"><img src="images/know-your-language.jpg" width="600" alt="Know Your Language: a reliable, up-to-date reference that compares ten programming languages side by side, for your agent and you"></a></p>
 

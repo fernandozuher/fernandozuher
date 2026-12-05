@@ -2,7 +2,7 @@ I work on front-end, back-end and the standard libraries of programming language
 care about using each technology well: knowing what its latest release changed, and
 what it now does better than before.
 
-## What I'm building
+## Personal projects
 
 **[Know Your Language](https://knowyourlanguage.com)**: AI agents often write a call
 the way they learned it in training, which may be an older way, one deprecated since,

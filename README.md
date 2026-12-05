@@ -29,6 +29,6 @@ welcome.
 
 ## Standard library contributions
 
-- **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: panic messages in `std`
+- **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: code in `std`
 - **[Go](https://github.com/golang/go/pulls?q=is%3Apr+author%3Afernandozuher)**: package documentation
 - **[C++ (libc++)](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3Afernandozuher)**: C++26 features

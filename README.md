@@ -4,12 +4,21 @@ before.
 
 ## What I'm building
 
-**[Know Your Language](https://knowyourlanguage.com)**: a reference that compares how
-Go, Rust, C, C++, Java, C#, JavaScript, TypeScript, Python and Ruby carry out the same
-operation, side by side. Over 400 pages, each call tied to the release that added it
-and to the language's own documentation, each example a program that ran. Available
-in nine human languages, with an MCP server and an HTTP API so that AI agents can
-check the code they write against the current release rather than their training data.
+**[Know Your Language](https://knowyourlanguage.com)**: AI agents often write a call
+the way they learned it in training, which may be an older way, one deprecated since,
+or one that doesn't exist. Know Your Language helps your agent, and you, write and
+review code that's right for the latest release of your language, or for your
+project's release. It covers ten languages: Go, Rust, C, C++, Java, C#, JavaScript,
+TypeScript, Python and Ruby.
+
+- 🤖 **For agents**: an MCP server, an HTTP API and an `llms.txt`. Before your agent
+  writes or reviews a call, it checks how your release writes it instead of recalling
+  it from training. Free, read-only, with no key or account.
+- 👀 **For you**: over 400 pages comparing how the ten languages carry out the same
+  operation or concept, each call tied to the release that added it and to the
+  language's own documentation, each example a program that ran. Also overviews of
+  ideas such as memory management and typing, and each language's releases to follow,
+  in nine human languages.
 
 **[morfo](https://knowyourlanguage.com/morfo)**: a standard-library companion in ten
 languages, organised into the same modules. Each port follows its own language's idiom

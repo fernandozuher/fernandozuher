@@ -7,8 +7,8 @@ before.
 **[Know Your Language](https://knowyourlanguage.com)**: AI agents often write a call
 the way they learned it in training, which may be an older way, one deprecated since,
 or one that doesn't exist. Know Your Language helps your agent, and you, write and
-review code that's right for the latest release of your language, or for your
-project's release. It covers ten languages: Go, Rust, C, C++, Java, C#, JavaScript,
+review code that's right for the language release your project uses, or for the
+latest one. It covers ten languages: Go, Rust, C, C++, Java, C#, JavaScript,
 TypeScript, Python and Ruby.
 
 - 🤖 **For agents**: an MCP server, an HTTP API and an `llms.txt`. Before your agent

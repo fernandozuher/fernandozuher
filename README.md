@@ -1,6 +1,6 @@
-Software engineer. I work with a wide range of technologies and care about using each
-one well: knowing what its latest release changed, and what it now does better than
-before.
+Software engineer working on front-end, back-end and standard libraries. I care about
+using each technology well: knowing what its latest release changed, and what it now
+does better than before.
 
 ## What I'm building
 

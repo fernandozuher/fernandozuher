@@ -27,6 +27,8 @@ and adds an operation only where that language's standard library lacks it, gets
 silently wrong, or makes it harder to read than it should be. An early preview, its
 code in review; reviewers welcome.
 
+<p align="center"><a href="https://knowyourlanguage.com/morfo"><img src="images/morfo.jpg" width="600" alt="morfo: a library that complements the standard libraries of ten programming languages with everyday operations"></a></p>
+
 ## Standard library contributions
 
 - **[Rust](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3Afernandozuher)**: code in `std`

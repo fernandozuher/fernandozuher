@@ -24,8 +24,8 @@ Ruby.
 **[morfo](https://knowyourlanguage.com/morfo)**: a standard-library companion in ten
 languages, organised into the same modules. Each port follows its own language's idiom
 and adds an operation only where that language's standard library lacks it, gets it
-silently wrong, or makes it harder to read than it should be. An early preview, its
-code in review; reviewers welcome.
+silently wrong, or makes it harder to read than it should be. An early preview: its
+code is public and in its first review, and no version has been released yet.
 
 <p align="center"><a href="https://knowyourlanguage.com/morfo"><img src="images/morfo.jpg" width="600" alt="morfo: a library that complements the standard libraries of ten programming languages with everyday operations"></a></p>
 

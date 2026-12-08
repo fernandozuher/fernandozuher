@@ -1,6 +1,7 @@
 I work on front-end, back-end and the standard libraries of programming languages, and
 care about using each technology well: knowing what its latest release changed, and
 what it now does better than before.
+On the back end I write Go, C++ and Java at work, and TypeScript on Node.js for Know Your Language.
 
 ## Personal projects
 
